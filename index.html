@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting...</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Courier New", monospace;
+        background: #0a0a0a;
+        color: #e0e0e0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .container {
+        text-align: center;
+      }
+      .dot {
+        width: 12px;
+        height: 12px;
+        background: #00ff88;
+        border-radius: 50%;
+        display: inline-block;
+        animation: pulse 0.8s ease-in-out infinite alternate;
+      }
+      @keyframes pulse {
+        from {
+          opacity: 0.3;
+          transform: scale(0.8);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1.2);
+        }
+      }
+      p {
+        margin-top: 16px;
+        font-size: 13px;
+        color: #555;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="dot"></div>
+      <p>Redirecting</p>
+    </div>
+    <script>
+      // =============================================
+      // DYNAMIC QR REDIRECT — Edit the URL below
+      // to change where your QR code points to.
+      // The QR code itself never needs to change!
+      // =============================================
+
+      var DESTINATION_URL = "https://ussince2018.fun";
+
+      // =============================================
+      // Do not edit below this line
+      // =============================================
+      window.location.replace(DESTINATION_URL);
+    </script>
+  </body>
+</html>
